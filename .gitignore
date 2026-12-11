@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =====================================
+# BrandIQ - Project-specific exclusions
+# =====================================
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Preserve data folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Environment configuration
+.env.*
+!.env.example
+
+# Saved machine learning models
+models/*.pkl
+models/*.joblib
+
+# Database backups
+*.dump
+*.backup
+
+# Power BI temporary files
+*.pbix.tmp
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
